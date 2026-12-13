@@ -1,7 +1,40 @@
 {
   "dialect": "functional_aten",
-  "model_json_sha256": "5ee1ec6693f453e94f16567ac4c307a9a2cbe4263183bae4cb4a549604fabfb8",
+  "model_json_sha256": "628bae669ada3318e698a9e4f59948435d4585d720f282ca7ac443933c35bba1",
   "ops": [
+    [
+      "aten._to_copy.default",
+      {
+        "dtype": "torch.bfloat16",
+        "memory_format": null,
+        "non_blocking": false,
+        "out_dtype": "bf16",
+        "out_rank": 3
+      },
+      1
+    ],
+    [
+      "aten._to_copy.default",
+      {
+        "dtype": "torch.float32",
+        "memory_format": null,
+        "non_blocking": false,
+        "out_dtype": "f32",
+        "out_rank": 3
+      },
+      1
+    ],
+    [
+      "aten._upsample_bicubic2d_aa.vec",
+      {
+        "align_corners": false,
+        "out_dtype": "f32",
+        "out_rank": 4,
+        "output_size": "[*2]",
+        "scale_factors": null
+      },
+      1
+    ],
     [
       "aten.add.Tensor",
       {
@@ -18,7 +51,7 @@
         "out_dtype": "bf16",
         "out_rank": 3
       },
-      1
+      2
     ],
     [
       "aten.clone.default",
@@ -128,6 +161,34 @@
       "aten.permute.default",
       {
         "dims": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "out_dtype": "f32",
+        "out_rank": 4
+      },
+      1
+    ],
+    [
+      "aten.permute.default",
+      {
+        "dims": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "out_dtype": "f32",
+        "out_rank": 4
+      },
+      1
+    ],
+    [
+      "aten.permute.default",
+      {
+        "dims": [
           2,
           0,
           3,
@@ -160,6 +221,18 @@
         "out_rank": 2
       },
       1
+    ],
+    [
+      "aten.slice.Tensor",
+      {
+        "dim": 1,
+        "end": "*",
+        "out_dtype": "bf16",
+        "out_rank": 3,
+        "start": "*",
+        "step": "*"
+      },
+      2
     ],
     [
       "aten.transpose.int",
@@ -197,10 +270,30 @@
         "size": "[*5]"
       },
       6
+    ],
+    [
+      "aten.view.default",
+      {
+        "out_dtype": "f32",
+        "out_rank": 3,
+        "size": "[*3]"
+      },
+      1
+    ],
+    [
+      "aten.view.default",
+      {
+        "out_dtype": "f32",
+        "out_rank": 4,
+        "size": "[*4]"
+      },
+      1
     ]
   ],
   "schema_version": 1,
   "schemas": {
+    "aten._to_copy.default": "_to_copy(Tensor self, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, bool non_blocking=False, MemoryFormat? memory_format=None) -> Tensor",
+    "aten._upsample_bicubic2d_aa.vec": "_upsample_bicubic2d_aa.vec(Tensor input, SymInt[]? output_size, bool align_corners, float[]? scale_factors) -> Tensor",
     "aten.add.Tensor": "add.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
     "aten.cat.default": "cat(Tensor[] tensors, int dim=0) -> Tensor",
     "aten.clone.default": "clone(Tensor self, *, MemoryFormat? memory_format=None) -> Tensor",
@@ -212,6 +305,7 @@
     "aten.permute.default": "permute(Tensor(a) self, int[] dims) -> Tensor(a)",
     "aten.scaled_dot_product_attention.default": "scaled_dot_product_attention(Tensor query, Tensor key, Tensor value, Tensor? attn_mask=None, float dropout_p=0., bool is_causal=False, *, float? scale=None, bool enable_gqa=False) -> Tensor",
     "aten.select.int": "select.int(Tensor(a) self, int dim, SymInt index) -> Tensor(a)",
+    "aten.slice.Tensor": "slice.Tensor(Tensor(a) self, int dim=0, SymInt? start=None, SymInt? end=None, SymInt step=1) -> Tensor(a)",
     "aten.transpose.int": "transpose.int(Tensor(a) self, int dim0, int dim1) -> Tensor(a)",
     "aten.unbind.int": "unbind.int(Tensor(a -> *) self, int dim=0) -> Tensor(a)[]",
     "aten.view.default": "view(Tensor(a) self, SymInt[] size) -> Tensor(a)"

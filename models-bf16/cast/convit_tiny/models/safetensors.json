@@ -1346,5 +1346,16 @@
       ]
     }
   },
-  "unmapped": []
+  "unmapped": [
+    "blocks.0.attn.rel_indices",
+    "blocks.1.attn.rel_indices",
+    "blocks.2.attn.rel_indices",
+    "blocks.3.attn.rel_indices",
+    "blocks.4.attn.rel_indices",
+    "blocks.5.attn.rel_indices",
+    "blocks.6.attn.rel_indices",
+    "blocks.7.attn.rel_indices",
+    "blocks.8.attn.rel_indices",
+    "blocks.9.attn.rel_indices"
+  ]
 }

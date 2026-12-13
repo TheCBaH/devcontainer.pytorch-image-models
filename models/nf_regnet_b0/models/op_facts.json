@@ -1,6 +1,6 @@
 {
   "dialect": "functional_aten",
-  "model_json_sha256": "2df277daa7294e534f97efd66413eef3e6c1461e9801d3deb41d5333fbc6a7e9",
+  "model_json_sha256": "b0af130a7c223526de86479fb0c2c476b3eb26864c8bbf24a96e8971e7060a22",
   "ops": [
     [
       "aten._native_batch_norm_legit.no_stats",

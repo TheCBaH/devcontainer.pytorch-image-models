@@ -1,0 +1,840 @@
+{
+  "schema_version": 1,
+  "source": {
+    "filename": "model.safetensors",
+    "repo_id": "timm/test_nfnet.r160_in1k",
+    "revision": "e48087158a69dff605402fc417f0eaf5c3136afa",
+    "sha256": "94117fcf9310e1cae5377f0ab91039d4c0e9e83fb15b72d374260b2529a66048",
+    "size": 1540792,
+    "url": "https://huggingface.co/timm/test_nfnet.r160_in1k/resolve/e48087158a69dff605402fc417f0eaf5c3136afa/model.safetensors"
+  },
+  "tensors": {
+    "model.final_conv.bias": {
+      "dtype": "F32",
+      "key": "final_conv.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.final_conv.gain": {
+      "dtype": "F32",
+      "key": "final_conv.gain",
+      "shape": [
+        192,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.final_conv.weight": {
+      "dtype": "F32",
+      "key": "final_conv.weight",
+      "shape": [
+        192,
+        128,
+        1,
+        1
+      ]
+    },
+    "model.head.fc.bias": {
+      "dtype": "F32",
+      "key": "head.fc.bias",
+      "shape": [
+        1000
+      ]
+    },
+    "model.head.fc.weight": {
+      "dtype": "F32",
+      "key": "head.fc.weight",
+      "shape": [
+        1000,
+        192
+      ]
+    },
+    "model.stages.0.0.attn_last.fc1.bias": {
+      "dtype": "F32",
+      "key": "stages.0.0.attn_last.fc1.bias",
+      "shape": [
+        8
+      ]
+    },
+    "model.stages.0.0.attn_last.fc1.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.attn_last.fc1.weight",
+      "shape": [
+        8,
+        32,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.attn_last.fc2.bias": {
+      "dtype": "F32",
+      "key": "stages.0.0.attn_last.fc2.bias",
+      "shape": [
+        32
+      ]
+    },
+    "model.stages.0.0.attn_last.fc2.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.attn_last.fc2.weight",
+      "shape": [
+        32,
+        8,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.conv1.bias": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv1.bias",
+      "shape": [
+        8
+      ]
+    },
+    "model.stages.0.0.conv1.gain": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv1.gain",
+      "shape": [
+        8,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.conv1.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv1.weight",
+      "shape": [
+        8,
+        128,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.conv2.bias": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv2.bias",
+      "shape": [
+        8
+      ]
+    },
+    "model.stages.0.0.conv2.gain": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv2.gain",
+      "shape": [
+        8,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.conv2.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv2.weight",
+      "shape": [
+        8,
+        8,
+        3,
+        3
+      ]
+    },
+    "model.stages.0.0.conv2b.bias": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv2b.bias",
+      "shape": [
+        8
+      ]
+    },
+    "model.stages.0.0.conv2b.gain": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv2b.gain",
+      "shape": [
+        8,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.conv2b.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv2b.weight",
+      "shape": [
+        8,
+        8,
+        3,
+        3
+      ]
+    },
+    "model.stages.0.0.conv3.bias": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv3.bias",
+      "shape": [
+        32
+      ]
+    },
+    "model.stages.0.0.conv3.gain": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv3.gain",
+      "shape": [
+        32,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.conv3.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv3.weight",
+      "shape": [
+        32,
+        8,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.downsample.conv.bias": {
+      "dtype": "F32",
+      "key": "stages.0.0.downsample.conv.bias",
+      "shape": [
+        32
+      ]
+    },
+    "model.stages.0.0.downsample.conv.gain": {
+      "dtype": "F32",
+      "key": "stages.0.0.downsample.conv.gain",
+      "shape": [
+        32,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.0.downsample.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.downsample.conv.weight",
+      "shape": [
+        32,
+        128,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.attn_last.fc1.bias": {
+      "dtype": "F32",
+      "key": "stages.1.0.attn_last.fc1.bias",
+      "shape": [
+        16
+      ]
+    },
+    "model.stages.1.0.attn_last.fc1.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.attn_last.fc1.weight",
+      "shape": [
+        16,
+        64,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.attn_last.fc2.bias": {
+      "dtype": "F32",
+      "key": "stages.1.0.attn_last.fc2.bias",
+      "shape": [
+        64
+      ]
+    },
+    "model.stages.1.0.attn_last.fc2.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.attn_last.fc2.weight",
+      "shape": [
+        64,
+        16,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.conv1.bias": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv1.bias",
+      "shape": [
+        16
+      ]
+    },
+    "model.stages.1.0.conv1.gain": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv1.gain",
+      "shape": [
+        16,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.conv1.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv1.weight",
+      "shape": [
+        16,
+        32,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.conv2.bias": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv2.bias",
+      "shape": [
+        16
+      ]
+    },
+    "model.stages.1.0.conv2.gain": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv2.gain",
+      "shape": [
+        16,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.conv2.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv2.weight",
+      "shape": [
+        16,
+        8,
+        3,
+        3
+      ]
+    },
+    "model.stages.1.0.conv2b.bias": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv2b.bias",
+      "shape": [
+        16
+      ]
+    },
+    "model.stages.1.0.conv2b.gain": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv2b.gain",
+      "shape": [
+        16,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.conv2b.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv2b.weight",
+      "shape": [
+        16,
+        8,
+        3,
+        3
+      ]
+    },
+    "model.stages.1.0.conv3.bias": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv3.bias",
+      "shape": [
+        64
+      ]
+    },
+    "model.stages.1.0.conv3.gain": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv3.gain",
+      "shape": [
+        64,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.conv3.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv3.weight",
+      "shape": [
+        64,
+        16,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.downsample.conv.bias": {
+      "dtype": "F32",
+      "key": "stages.1.0.downsample.conv.bias",
+      "shape": [
+        64
+      ]
+    },
+    "model.stages.1.0.downsample.conv.gain": {
+      "dtype": "F32",
+      "key": "stages.1.0.downsample.conv.gain",
+      "shape": [
+        64,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.downsample.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.downsample.conv.weight",
+      "shape": [
+        64,
+        32,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.attn_last.fc1.bias": {
+      "dtype": "F32",
+      "key": "stages.2.0.attn_last.fc1.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.2.0.attn_last.fc1.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.attn_last.fc1.weight",
+      "shape": [
+        24,
+        96,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.attn_last.fc2.bias": {
+      "dtype": "F32",
+      "key": "stages.2.0.attn_last.fc2.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.0.attn_last.fc2.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.attn_last.fc2.weight",
+      "shape": [
+        96,
+        24,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.conv1.bias": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv1.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.2.0.conv1.gain": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv1.gain",
+      "shape": [
+        24,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.conv1.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv1.weight",
+      "shape": [
+        24,
+        64,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.conv2.bias": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv2.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.2.0.conv2.gain": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv2.gain",
+      "shape": [
+        24,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.conv2.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv2.weight",
+      "shape": [
+        24,
+        8,
+        3,
+        3
+      ]
+    },
+    "model.stages.2.0.conv2b.bias": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv2b.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.2.0.conv2b.gain": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv2b.gain",
+      "shape": [
+        24,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.conv2b.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv2b.weight",
+      "shape": [
+        24,
+        8,
+        3,
+        3
+      ]
+    },
+    "model.stages.2.0.conv3.bias": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv3.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.0.conv3.gain": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv3.gain",
+      "shape": [
+        96,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.conv3.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv3.weight",
+      "shape": [
+        96,
+        24,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.downsample.conv.bias": {
+      "dtype": "F32",
+      "key": "stages.2.0.downsample.conv.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.0.downsample.conv.gain": {
+      "dtype": "F32",
+      "key": "stages.2.0.downsample.conv.gain",
+      "shape": [
+        96,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.downsample.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.downsample.conv.weight",
+      "shape": [
+        96,
+        64,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.attn_last.fc1.bias": {
+      "dtype": "F32",
+      "key": "stages.3.0.attn_last.fc1.bias",
+      "shape": [
+        32
+      ]
+    },
+    "model.stages.3.0.attn_last.fc1.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.attn_last.fc1.weight",
+      "shape": [
+        32,
+        128,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.attn_last.fc2.bias": {
+      "dtype": "F32",
+      "key": "stages.3.0.attn_last.fc2.bias",
+      "shape": [
+        128
+      ]
+    },
+    "model.stages.3.0.attn_last.fc2.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.attn_last.fc2.weight",
+      "shape": [
+        128,
+        32,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.conv1.bias": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv1.bias",
+      "shape": [
+        32
+      ]
+    },
+    "model.stages.3.0.conv1.gain": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv1.gain",
+      "shape": [
+        32,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.conv1.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv1.weight",
+      "shape": [
+        32,
+        96,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.conv2.bias": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv2.bias",
+      "shape": [
+        32
+      ]
+    },
+    "model.stages.3.0.conv2.gain": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv2.gain",
+      "shape": [
+        32,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.conv2.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv2.weight",
+      "shape": [
+        32,
+        8,
+        3,
+        3
+      ]
+    },
+    "model.stages.3.0.conv2b.bias": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv2b.bias",
+      "shape": [
+        32
+      ]
+    },
+    "model.stages.3.0.conv2b.gain": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv2b.gain",
+      "shape": [
+        32,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.conv2b.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv2b.weight",
+      "shape": [
+        32,
+        8,
+        3,
+        3
+      ]
+    },
+    "model.stages.3.0.conv3.bias": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv3.bias",
+      "shape": [
+        128
+      ]
+    },
+    "model.stages.3.0.conv3.gain": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv3.gain",
+      "shape": [
+        128,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.conv3.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv3.weight",
+      "shape": [
+        128,
+        32,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.downsample.conv.bias": {
+      "dtype": "F32",
+      "key": "stages.3.0.downsample.conv.bias",
+      "shape": [
+        128
+      ]
+    },
+    "model.stages.3.0.downsample.conv.gain": {
+      "dtype": "F32",
+      "key": "stages.3.0.downsample.conv.gain",
+      "shape": [
+        128,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.downsample.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.downsample.conv.weight",
+      "shape": [
+        128,
+        96,
+        1,
+        1
+      ]
+    },
+    "model.stem.conv1.bias": {
+      "dtype": "F32",
+      "key": "stem.conv1.bias",
+      "shape": [
+        16
+      ]
+    },
+    "model.stem.conv1.gain": {
+      "dtype": "F32",
+      "key": "stem.conv1.gain",
+      "shape": [
+        16,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stem.conv1.weight": {
+      "dtype": "F32",
+      "key": "stem.conv1.weight",
+      "shape": [
+        16,
+        3,
+        3,
+        3
+      ]
+    },
+    "model.stem.conv2.bias": {
+      "dtype": "F32",
+      "key": "stem.conv2.bias",
+      "shape": [
+        32
+      ]
+    },
+    "model.stem.conv2.gain": {
+      "dtype": "F32",
+      "key": "stem.conv2.gain",
+      "shape": [
+        32,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stem.conv2.weight": {
+      "dtype": "F32",
+      "key": "stem.conv2.weight",
+      "shape": [
+        32,
+        16,
+        3,
+        3
+      ]
+    },
+    "model.stem.conv3.bias": {
+      "dtype": "F32",
+      "key": "stem.conv3.bias",
+      "shape": [
+        64
+      ]
+    },
+    "model.stem.conv3.gain": {
+      "dtype": "F32",
+      "key": "stem.conv3.gain",
+      "shape": [
+        64,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stem.conv3.weight": {
+      "dtype": "F32",
+      "key": "stem.conv3.weight",
+      "shape": [
+        64,
+        32,
+        3,
+        3
+      ]
+    },
+    "model.stem.conv4.bias": {
+      "dtype": "F32",
+      "key": "stem.conv4.bias",
+      "shape": [
+        128
+      ]
+    },
+    "model.stem.conv4.gain": {
+      "dtype": "F32",
+      "key": "stem.conv4.gain",
+      "shape": [
+        128,
+        1,
+        1,
+        1
+      ]
+    },
+    "model.stem.conv4.weight": {
+      "dtype": "F32",
+      "key": "stem.conv4.weight",
+      "shape": [
+        128,
+        64,
+        3,
+        3
+      ]
+    }
+  },
+  "unmapped": []
+}

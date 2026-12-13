@@ -76,3 +76,11 @@ models:
       representative is now fastvit_t12. fastvit_sa12 remains available
       upstream.
     migrate_to: fastvit_t12
+
+  hgnetv2_b0:
+    removed_in: v0.0.8
+    reason: >-
+      Coverage selection reshuffled after the timm 1.0.32 update. The
+      selected release tier has no HGNet representative; hgnetv2_b0
+      remains available upstream.
+    migrate_to: null
