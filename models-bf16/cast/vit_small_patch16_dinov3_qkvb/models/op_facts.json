@@ -1,6 +1,6 @@
 {
   "dialect": "functional_aten",
-  "model_json_sha256": "d06cca431af0c080e31f2eede1e9826800ab9ba32aa670efb94938c7492bed8e",
+  "model_json_sha256": "baede4f1979e0b27797f45176aeca3e642a1d1754900433726e308e57bf19a60",
   "ops": [
     [
       "aten._to_copy.default",
@@ -9,9 +9,9 @@
         "memory_format": null,
         "non_blocking": false,
         "out_dtype": "bf16",
-        "out_rank": 3
+        "out_rank": 4
       },
-      1
+      24
     ],
     [
       "aten._unsafe_view.default",
@@ -35,19 +35,19 @@
       "aten.add.Tensor",
       {
         "alpha": 1,
-        "out_dtype": "bf16",
-        "out_rank": 4
+        "out_dtype": "f32",
+        "out_rank": 1
       },
-      24
+      2
     ],
     [
       "aten.add.Tensor",
       {
         "alpha": 1,
         "out_dtype": "f32",
-        "out_rank": 1
+        "out_rank": 4
       },
-      2
+      24
     ],
     [
       "aten.arange.start",
@@ -65,18 +65,18 @@
       {
         "dim": -1,
         "out_dtype": "bf16",
-        "out_rank": 2
+        "out_rank": 4
       },
-      1
+      24
     ],
     [
       "aten.cat.default",
       {
         "dim": -1,
-        "out_dtype": "bf16",
-        "out_rank": 4
+        "out_dtype": "f32",
+        "out_rank": 2
       },
-      24
+      3
     ],
     [
       "aten.cat.default",
@@ -161,16 +161,8 @@
     [
       "aten.cos.default",
       {
-        "out_dtype": "bf16",
+        "out_dtype": "f32",
         "out_rank": 2
-      },
-      1
-    ],
-    [
-      "aten.div.Tensor",
-      {
-        "out_dtype": "bf16",
-        "out_rank": 3
       },
       1
     ],
@@ -181,6 +173,14 @@
         "out_rank": 1
       },
       2
+    ],
+    [
+      "aten.div.Tensor",
+      {
+        "out_dtype": "f32",
+        "out_rank": 3
+      },
+      1
     ],
     [
       "aten.expand.default",
@@ -248,23 +248,23 @@
         "out_dtype": "bf16",
         "out_rank": 3
       },
-      25
-    ],
-    [
-      "aten.mul.Tensor",
-      {
-        "out_dtype": "bf16",
-        "out_rank": 4
-      },
-      48
+      24
     ],
     [
       "aten.mul.Tensor",
       {
         "out_dtype": "f32",
-        "out_rank": 2
+        "out_rank": 3
       },
-      1
+      2
+    ],
+    [
+      "aten.mul.Tensor",
+      {
+        "out_dtype": "f32",
+        "out_rank": 4
+      },
+      48
     ],
     [
       "aten.neg.default",
@@ -318,7 +318,7 @@
     [
       "aten.sin.default",
       {
-        "out_dtype": "bf16",
+        "out_dtype": "f32",
         "out_rank": 2
       },
       1
@@ -352,7 +352,7 @@
       {
         "dim": -1,
         "out_dtype": "bf16",
-        "out_rank": 2,
+        "out_rank": 4,
         "split_size": "*"
       },
       24
@@ -361,8 +361,8 @@
       "aten.split.Tensor",
       {
         "dim": -1,
-        "out_dtype": "bf16",
-        "out_rank": 4,
+        "out_dtype": "f32",
+        "out_rank": 2,
         "split_size": "*"
       },
       24
@@ -381,16 +381,7 @@
       {
         "alpha": 1,
         "out_dtype": "f32",
-        "out_rank": 2
-      },
-      1
-    ],
-    [
-      "aten.tile.default",
-      {
-        "dims": "[*1]",
-        "out_dtype": "bf16",
-        "out_rank": 2
+        "out_rank": 3
       },
       1
     ],
@@ -425,7 +416,7 @@
       "aten.unsqueeze.default",
       {
         "dim": 0,
-        "out_dtype": "bf16",
+        "out_dtype": "f32",
         "out_rank": 2
       },
       1
@@ -434,7 +425,7 @@
       "aten.unsqueeze.default",
       {
         "dim": 1,
-        "out_dtype": "bf16",
+        "out_dtype": "f32",
         "out_rank": 3
       },
       1
@@ -445,15 +436,6 @@
         "dim": 2,
         "out_dtype": "f32",
         "out_rank": 3
-      },
-      1
-    ],
-    [
-      "aten.view.default",
-      {
-        "out_dtype": "bf16",
-        "out_rank": 2,
-        "size": "[*2]"
       },
       1
     ],
@@ -482,7 +464,7 @@
         "out_rank": 2,
         "size": "[*2]"
       },
-      1
+      2
     ]
   ],
   "schema_version": 1,
@@ -511,7 +493,6 @@
     "aten.split.Tensor": "split.Tensor(Tensor(a -> *) self, SymInt split_size, int dim=0) -> Tensor(a)[]",
     "aten.stack.default": "stack(Tensor[] tensors, int dim=0) -> Tensor",
     "aten.sub.Tensor": "sub.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
-    "aten.tile.default": "tile(Tensor self, SymInt[] dims) -> Tensor",
     "aten.transpose.int": "transpose.int(Tensor(a) self, int dim0, int dim1) -> Tensor(a)",
     "aten.type_as.default": "type_as(Tensor self, Tensor other) -> Tensor",
     "aten.unbind.int": "unbind.int(Tensor(a -> *) self, int dim=0) -> Tensor(a)[]",

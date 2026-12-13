@@ -1,0 +1,1516 @@
+{
+  "schema_version": 1,
+  "source": {
+    "filename": "model.safetensors",
+    "repo_id": "munehiro-k/cspnext_tiny.rsb_a1_in1k",
+    "revision": "10d4b63c69f6a4aef1035ef55637736ccbba768c",
+    "sha256": "e5484c9e8e02eb5ad6b70d58cb3ee8227caaad6a824ff78a4195375f86021fb1",
+    "size": 10987104,
+    "url": "https://huggingface.co/munehiro-k/cspnext_tiny.rsb_a1_in1k/resolve/10d4b63c69f6a4aef1035ef55637736ccbba768c/model.safetensors"
+  },
+  "tensors": {
+    "model.head.fc.bias": {
+      "dtype": "F32",
+      "key": "head.fc.bias",
+      "shape": [
+        1000
+      ]
+    },
+    "model.head.fc.weight": {
+      "dtype": "F32",
+      "key": "head.fc.weight",
+      "shape": [
+        1000,
+        384
+      ]
+    },
+    "model.stages.0.0.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.0.0.bn.bias",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.0.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.0.0.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.0.0.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.0.0.bn.running_mean",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.0.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.0.0.bn.running_var",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.0.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.bn.weight",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.0.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.0.0.conv.weight",
+      "shape": [
+        48,
+        24,
+        3,
+        3
+      ]
+    },
+    "model.stages.0.1.attention.fc.bias": {
+      "dtype": "F32",
+      "key": "stages.0.1.attention.fc.bias",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.1.attention.fc.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.attention.fc.weight",
+      "shape": [
+        48,
+        48,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv1.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv1.bn.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv1.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.0.1.blocks.0.conv1.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.0.1.blocks.0.conv1.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv1.bn.running_mean",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv1.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv1.bn.running_var",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv1.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv1.bn.weight",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv1.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv1.conv.weight",
+      "shape": [
+        24,
+        24,
+        3,
+        3
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.depthwise_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.depthwise_conv.bn.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.depthwise_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.0.1.blocks.0.conv2.depthwise_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.0.1.blocks.0.conv2.depthwise_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.depthwise_conv.bn.running_mean",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.depthwise_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.depthwise_conv.bn.running_var",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.depthwise_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.depthwise_conv.bn.weight",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.depthwise_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.depthwise_conv.conv.weight",
+      "shape": [
+        24,
+        1,
+        5,
+        5
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.pointwise_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.pointwise_conv.bn.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.pointwise_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.0.1.blocks.0.conv2.pointwise_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.0.1.blocks.0.conv2.pointwise_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.pointwise_conv.bn.running_mean",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.pointwise_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.pointwise_conv.bn.running_var",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.pointwise_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.pointwise_conv.bn.weight",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.blocks.0.conv2.pointwise_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.blocks.0.conv2.pointwise_conv.conv.weight",
+      "shape": [
+        24,
+        24,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.1.final_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.0.1.final_conv.bn.bias",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.1.final_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.0.1.final_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.0.1.final_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.0.1.final_conv.bn.running_mean",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.1.final_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.0.1.final_conv.bn.running_var",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.1.final_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.final_conv.bn.weight",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.0.1.final_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.final_conv.conv.weight",
+      "shape": [
+        48,
+        48,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.1.main_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.0.1.main_conv.bn.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.main_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.0.1.main_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.0.1.main_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.0.1.main_conv.bn.running_mean",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.main_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.0.1.main_conv.bn.running_var",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.main_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.main_conv.bn.weight",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.main_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.main_conv.conv.weight",
+      "shape": [
+        24,
+        48,
+        1,
+        1
+      ]
+    },
+    "model.stages.0.1.short_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.0.1.short_conv.bn.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.short_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.0.1.short_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.0.1.short_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.0.1.short_conv.bn.running_mean",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.short_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.0.1.short_conv.bn.running_var",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.short_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.short_conv.bn.weight",
+      "shape": [
+        24
+      ]
+    },
+    "model.stages.0.1.short_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.0.1.short_conv.conv.weight",
+      "shape": [
+        24,
+        48,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.0.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.1.0.bn.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.0.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.1.0.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.1.0.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.1.0.bn.running_mean",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.0.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.1.0.bn.running_var",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.0.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.bn.weight",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.0.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.1.0.conv.weight",
+      "shape": [
+        96,
+        48,
+        3,
+        3
+      ]
+    },
+    "model.stages.1.1.attention.fc.bias": {
+      "dtype": "F32",
+      "key": "stages.1.1.attention.fc.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.1.attention.fc.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.attention.fc.weight",
+      "shape": [
+        96,
+        96,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv1.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv1.bn.bias",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv1.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.1.1.blocks.0.conv1.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.1.1.blocks.0.conv1.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv1.bn.running_mean",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv1.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv1.bn.running_var",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv1.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv1.bn.weight",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv1.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv1.conv.weight",
+      "shape": [
+        48,
+        48,
+        3,
+        3
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.depthwise_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.depthwise_conv.bn.bias",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.depthwise_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.1.1.blocks.0.conv2.depthwise_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.1.1.blocks.0.conv2.depthwise_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.depthwise_conv.bn.running_mean",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.depthwise_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.depthwise_conv.bn.running_var",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.depthwise_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.depthwise_conv.bn.weight",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.depthwise_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.depthwise_conv.conv.weight",
+      "shape": [
+        48,
+        1,
+        5,
+        5
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.pointwise_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.pointwise_conv.bn.bias",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.pointwise_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.1.1.blocks.0.conv2.pointwise_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.1.1.blocks.0.conv2.pointwise_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.pointwise_conv.bn.running_mean",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.pointwise_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.pointwise_conv.bn.running_var",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.pointwise_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.pointwise_conv.bn.weight",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.blocks.0.conv2.pointwise_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.blocks.0.conv2.pointwise_conv.conv.weight",
+      "shape": [
+        48,
+        48,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.1.final_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.1.1.final_conv.bn.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.1.final_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.1.1.final_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.1.1.final_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.1.1.final_conv.bn.running_mean",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.1.final_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.1.1.final_conv.bn.running_var",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.1.final_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.final_conv.bn.weight",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.1.1.final_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.final_conv.conv.weight",
+      "shape": [
+        96,
+        96,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.1.main_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.1.1.main_conv.bn.bias",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.main_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.1.1.main_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.1.1.main_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.1.1.main_conv.bn.running_mean",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.main_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.1.1.main_conv.bn.running_var",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.main_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.main_conv.bn.weight",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.main_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.main_conv.conv.weight",
+      "shape": [
+        48,
+        96,
+        1,
+        1
+      ]
+    },
+    "model.stages.1.1.short_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.1.1.short_conv.bn.bias",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.short_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.1.1.short_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.1.1.short_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.1.1.short_conv.bn.running_mean",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.short_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.1.1.short_conv.bn.running_var",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.short_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.short_conv.bn.weight",
+      "shape": [
+        48
+      ]
+    },
+    "model.stages.1.1.short_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.1.1.short_conv.conv.weight",
+      "shape": [
+        48,
+        96,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.0.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.2.0.bn.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.0.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.2.0.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.2.0.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.2.0.bn.running_mean",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.0.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.2.0.bn.running_var",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.0.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.bn.weight",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.0.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.2.0.conv.weight",
+      "shape": [
+        192,
+        96,
+        3,
+        3
+      ]
+    },
+    "model.stages.2.1.attention.fc.bias": {
+      "dtype": "F32",
+      "key": "stages.2.1.attention.fc.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.1.attention.fc.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.attention.fc.weight",
+      "shape": [
+        192,
+        192,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv1.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv1.bn.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv1.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.2.1.blocks.0.conv1.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.2.1.blocks.0.conv1.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv1.bn.running_mean",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv1.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv1.bn.running_var",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv1.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv1.bn.weight",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv1.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv1.conv.weight",
+      "shape": [
+        96,
+        96,
+        3,
+        3
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.depthwise_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.depthwise_conv.bn.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.depthwise_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.2.1.blocks.0.conv2.depthwise_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.2.1.blocks.0.conv2.depthwise_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.depthwise_conv.bn.running_mean",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.depthwise_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.depthwise_conv.bn.running_var",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.depthwise_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.depthwise_conv.bn.weight",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.depthwise_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.depthwise_conv.conv.weight",
+      "shape": [
+        96,
+        1,
+        5,
+        5
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.pointwise_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.pointwise_conv.bn.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.pointwise_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.2.1.blocks.0.conv2.pointwise_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.2.1.blocks.0.conv2.pointwise_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.pointwise_conv.bn.running_mean",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.pointwise_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.pointwise_conv.bn.running_var",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.pointwise_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.pointwise_conv.bn.weight",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.blocks.0.conv2.pointwise_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.blocks.0.conv2.pointwise_conv.conv.weight",
+      "shape": [
+        96,
+        96,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.1.final_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.2.1.final_conv.bn.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.1.final_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.2.1.final_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.2.1.final_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.2.1.final_conv.bn.running_mean",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.1.final_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.2.1.final_conv.bn.running_var",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.1.final_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.final_conv.bn.weight",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.2.1.final_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.final_conv.conv.weight",
+      "shape": [
+        192,
+        192,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.1.main_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.2.1.main_conv.bn.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.main_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.2.1.main_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.2.1.main_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.2.1.main_conv.bn.running_mean",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.main_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.2.1.main_conv.bn.running_var",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.main_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.main_conv.bn.weight",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.main_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.main_conv.conv.weight",
+      "shape": [
+        96,
+        192,
+        1,
+        1
+      ]
+    },
+    "model.stages.2.1.short_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.2.1.short_conv.bn.bias",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.short_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.2.1.short_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.2.1.short_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.2.1.short_conv.bn.running_mean",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.short_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.2.1.short_conv.bn.running_var",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.short_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.short_conv.bn.weight",
+      "shape": [
+        96
+      ]
+    },
+    "model.stages.2.1.short_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.2.1.short_conv.conv.weight",
+      "shape": [
+        96,
+        192,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.0.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.0.bn.bias",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.0.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.0.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.0.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.0.bn.running_mean",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.0.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.0.bn.running_var",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.0.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.bn.weight",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.0.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.0.conv.weight",
+      "shape": [
+        384,
+        192,
+        3,
+        3
+      ]
+    },
+    "model.stages.3.1.conv1.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv1.bn.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.1.conv1.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.1.conv1.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.1.conv1.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv1.bn.running_mean",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.1.conv1.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv1.bn.running_var",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.1.conv1.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv1.bn.weight",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.1.conv1.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv1.conv.weight",
+      "shape": [
+        192,
+        384,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.1.conv2.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv2.bn.bias",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.1.conv2.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.1.conv2.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.1.conv2.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv2.bn.running_mean",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.1.conv2.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv2.bn.running_var",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.1.conv2.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv2.bn.weight",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.1.conv2.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.1.conv2.conv.weight",
+      "shape": [
+        384,
+        768,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.2.attention.fc.bias": {
+      "dtype": "F32",
+      "key": "stages.3.2.attention.fc.bias",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.2.attention.fc.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.attention.fc.weight",
+      "shape": [
+        384,
+        384,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv1.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv1.bn.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv1.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.2.blocks.0.conv1.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.2.blocks.0.conv1.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv1.bn.running_mean",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv1.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv1.bn.running_var",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv1.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv1.bn.weight",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv1.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv1.conv.weight",
+      "shape": [
+        192,
+        192,
+        3,
+        3
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.depthwise_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.depthwise_conv.bn.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.depthwise_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.2.blocks.0.conv2.depthwise_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.2.blocks.0.conv2.depthwise_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.depthwise_conv.bn.running_mean",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.depthwise_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.depthwise_conv.bn.running_var",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.depthwise_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.depthwise_conv.bn.weight",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.depthwise_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.depthwise_conv.conv.weight",
+      "shape": [
+        192,
+        1,
+        5,
+        5
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.pointwise_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.pointwise_conv.bn.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.pointwise_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.2.blocks.0.conv2.pointwise_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.2.blocks.0.conv2.pointwise_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.pointwise_conv.bn.running_mean",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.pointwise_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.pointwise_conv.bn.running_var",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.pointwise_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.pointwise_conv.bn.weight",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.blocks.0.conv2.pointwise_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.blocks.0.conv2.pointwise_conv.conv.weight",
+      "shape": [
+        192,
+        192,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.2.final_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.2.final_conv.bn.bias",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.2.final_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.2.final_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.2.final_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.2.final_conv.bn.running_mean",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.2.final_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.2.final_conv.bn.running_var",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.2.final_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.final_conv.bn.weight",
+      "shape": [
+        384
+      ]
+    },
+    "model.stages.3.2.final_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.final_conv.conv.weight",
+      "shape": [
+        384,
+        384,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.2.main_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.2.main_conv.bn.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.main_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.2.main_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.2.main_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.2.main_conv.bn.running_mean",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.main_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.2.main_conv.bn.running_var",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.main_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.main_conv.bn.weight",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.main_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.main_conv.conv.weight",
+      "shape": [
+        192,
+        384,
+        1,
+        1
+      ]
+    },
+    "model.stages.3.2.short_conv.bn.bias": {
+      "dtype": "F32",
+      "key": "stages.3.2.short_conv.bn.bias",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.short_conv.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stages.3.2.short_conv.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stages.3.2.short_conv.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stages.3.2.short_conv.bn.running_mean",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.short_conv.bn.running_var": {
+      "dtype": "F32",
+      "key": "stages.3.2.short_conv.bn.running_var",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.short_conv.bn.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.short_conv.bn.weight",
+      "shape": [
+        192
+      ]
+    },
+    "model.stages.3.2.short_conv.conv.weight": {
+      "dtype": "F32",
+      "key": "stages.3.2.short_conv.conv.weight",
+      "shape": [
+        192,
+        384,
+        1,
+        1
+      ]
+    },
+    "model.stem.0.bn.bias": {
+      "dtype": "F32",
+      "key": "stem.0.bn.bias",
+      "shape": [
+        12
+      ]
+    },
+    "model.stem.0.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stem.0.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stem.0.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stem.0.bn.running_mean",
+      "shape": [
+        12
+      ]
+    },
+    "model.stem.0.bn.running_var": {
+      "dtype": "F32",
+      "key": "stem.0.bn.running_var",
+      "shape": [
+        12
+      ]
+    },
+    "model.stem.0.bn.weight": {
+      "dtype": "F32",
+      "key": "stem.0.bn.weight",
+      "shape": [
+        12
+      ]
+    },
+    "model.stem.0.conv.weight": {
+      "dtype": "F32",
+      "key": "stem.0.conv.weight",
+      "shape": [
+        12,
+        3,
+        3,
+        3
+      ]
+    },
+    "model.stem.1.bn.bias": {
+      "dtype": "F32",
+      "key": "stem.1.bn.bias",
+      "shape": [
+        12
+      ]
+    },
+    "model.stem.1.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stem.1.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stem.1.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stem.1.bn.running_mean",
+      "shape": [
+        12
+      ]
+    },
+    "model.stem.1.bn.running_var": {
+      "dtype": "F32",
+      "key": "stem.1.bn.running_var",
+      "shape": [
+        12
+      ]
+    },
+    "model.stem.1.bn.weight": {
+      "dtype": "F32",
+      "key": "stem.1.bn.weight",
+      "shape": [
+        12
+      ]
+    },
+    "model.stem.1.conv.weight": {
+      "dtype": "F32",
+      "key": "stem.1.conv.weight",
+      "shape": [
+        12,
+        12,
+        3,
+        3
+      ]
+    },
+    "model.stem.2.bn.bias": {
+      "dtype": "F32",
+      "key": "stem.2.bn.bias",
+      "shape": [
+        24
+      ]
+    },
+    "model.stem.2.bn.num_batches_tracked": {
+      "dtype": "I64",
+      "key": "stem.2.bn.num_batches_tracked",
+      "shape": []
+    },
+    "model.stem.2.bn.running_mean": {
+      "dtype": "F32",
+      "key": "stem.2.bn.running_mean",
+      "shape": [
+        24
+      ]
+    },
+    "model.stem.2.bn.running_var": {
+      "dtype": "F32",
+      "key": "stem.2.bn.running_var",
+      "shape": [
+        24
+      ]
+    },
+    "model.stem.2.bn.weight": {
+      "dtype": "F32",
+      "key": "stem.2.bn.weight",
+      "shape": [
+        24
+      ]
+    },
+    "model.stem.2.conv.weight": {
+      "dtype": "F32",
+      "key": "stem.2.conv.weight",
+      "shape": [
+        24,
+        12,
+        3,
+        3
+      ]
+    }
+  },
+  "unmapped": []
+}

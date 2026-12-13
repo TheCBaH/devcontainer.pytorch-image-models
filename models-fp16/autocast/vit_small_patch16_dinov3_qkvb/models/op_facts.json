@@ -1,6 +1,6 @@
 {
   "dialect": "functional_aten",
-  "model_json_sha256": "4aac243a6c72582316c4b2ad3416b10814004a4eab56c29b7af62496baac6d27",
+  "model_json_sha256": "08c905acafe5f790f2eb4647647d5eba868196b270f2e50c06810c9e894569e3",
   "ops": [
     [
       "aten._to_copy.default",
@@ -44,7 +44,7 @@
         "out_dtype": "f16",
         "out_rank": 4
       },
-      2
+      26
     ],
     [
       "aten._to_copy.default",
@@ -56,17 +56,6 @@
         "out_rank": 3
       },
       1
-    ],
-    [
-      "aten._to_copy.default",
-      {
-        "dtype": "torch.float32",
-        "memory_format": null,
-        "non_blocking": false,
-        "out_dtype": "f32",
-        "out_rank": 4
-      },
-      24
     ],
     [
       "aten._unsafe_view.default",
@@ -131,7 +120,7 @@
         "out_dtype": "f32",
         "out_rank": 2
       },
-      1
+      3
     ],
     [
       "aten.cat.default",
@@ -155,7 +144,7 @@
       "aten.cat.default",
       {
         "dim": 2,
-        "out_dtype": "f32",
+        "out_dtype": "f16",
         "out_rank": 4
       },
       24
@@ -310,17 +299,9 @@
       "aten.mul.Tensor",
       {
         "out_dtype": "f32",
-        "out_rank": 2
-      },
-      1
-    ],
-    [
-      "aten.mul.Tensor",
-      {
-        "out_dtype": "f32",
         "out_rank": 3
       },
-      25
+      26
     ],
     [
       "aten.mul.Tensor",
@@ -445,16 +426,7 @@
       {
         "alpha": 1,
         "out_dtype": "f32",
-        "out_rank": 2
-      },
-      1
-    ],
-    [
-      "aten.tile.default",
-      {
-        "dims": "[*1]",
-        "out_dtype": "f32",
-        "out_rank": 2
+        "out_rank": 3
       },
       1
     ],
@@ -566,7 +538,6 @@
     "aten.split.Tensor": "split.Tensor(Tensor(a -> *) self, SymInt split_size, int dim=0) -> Tensor(a)[]",
     "aten.stack.default": "stack(Tensor[] tensors, int dim=0) -> Tensor",
     "aten.sub.Tensor": "sub.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
-    "aten.tile.default": "tile(Tensor self, SymInt[] dims) -> Tensor",
     "aten.transpose.int": "transpose.int(Tensor(a) self, int dim0, int dim1) -> Tensor(a)",
     "aten.type_as.default": "type_as(Tensor self, Tensor other) -> Tensor",
     "aten.unbind.int": "unbind.int(Tensor(a -> *) self, int dim=0) -> Tensor(a)[]",

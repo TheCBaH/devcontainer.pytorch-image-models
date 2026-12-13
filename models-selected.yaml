@@ -24,23 +24,23 @@ selection:
   max_weight_mb: 150.0
   release_max_weight_mb: 100.0
   models: 100
-  op_configs_covered: 2094/3151
-  families_covered: 43/96
-  total_nodes: 30427
-  release_models: 69
+  op_configs_covered: 2103/3241
+  families_covered: 44/100
+  total_nodes: 30364
+  release_models: 70
 uncovered_op_configs:
+- aten._assert_async.default {}
+- 'aten._assert_async.msg {"assert_msg": "one_hot: Class values must be non-negative."}'
+- 'aten._assert_async.msg {"assert_msg": "one_hot: Class values must be smaller than num_classes."}'
 - 'aten._native_batch_norm_legit_no_training.default {"eps": 1e-05, "momentum": 0.1, "out_dtype": "f32",
   "out_rank": 3}'
-- 'aten._native_batch_norm_legit_no_training.default {"eps": 1e-06, "momentum": 0.1, "out_dtype": "f32",
-  "out_rank": 4}'
 - 'aten._native_batch_norm_legit_no_training.default {"eps": 1e-07, "momentum": 0.1, "out_dtype": "f32",
   "out_rank": 4}'
 - 'aten._softmax.default {"dim": 2, "half_to_float": false, "out_dtype": "f32", "out_rank": 4}'
+- 'aten._to_copy.default {"dtype": "torch.int64", "memory_format": null, "non_blocking": false, "out_dtype":
+  "i64", "out_rank": 4}'
 - 'aten._unsafe_view.default {"out_dtype": "f32", "out_rank": 6, "size": "[*6]"}'
-- 'aten._upsample_bicubic2d_aa.default {"align_corners": false, "out_dtype": "f32", "out_rank": 4, "output_size":
-  "[*2]", "scales_h": null, "scales_w": null}'
-- 'aten._upsample_bicubic2d_aa.vec {"align_corners": false, "out_dtype": "f32", "out_rank": 4, "output_size":
-  "[*2]", "scale_factors": null}'
+- 'aten._unsafe_view.default {"out_dtype": "i64", "out_rank": 1, "size": "[*1]"}'
 - 'aten._upsample_bilinear2d_aa.default {"align_corners": false, "out_dtype": "f32", "out_rank": 4, "output_size":
   "[*2]", "scales_h": null, "scales_w": null}'
 - 'aten._upsample_bilinear2d_aa.vec {"align_corners": false, "out_dtype": "f32", "out_rank": 4, "output_size":
@@ -51,10 +51,15 @@ uncovered_op_configs:
 - 'aten.add.Tensor {"alpha": 1, "out_dtype": "f32", "out_rank": 0}'
 - 'aten.add_.Tensor {"alpha": 1, "out_dtype": "f32", "out_rank": 3}'
 - 'aten.addcmul.default {"out_dtype": "f32", "out_rank": 3, "value": 1}'
+- 'aten.all.default {"out_dtype": "bool", "out_rank": 0}'
+- 'aten.all.dim {"dim": 1, "keepdim": false, "out_dtype": "bool", "out_rank": 2}'
 - 'aten.any.dim {"dim": -1, "keepdim": true, "out_dtype": "bool", "out_rank": 3}'
+- 'aten.any.dims {"dim": null, "keepdim": false, "out_dtype": "bool", "out_rank": 0}'
 - 'aten.arange.default {"dtype": "torch.float32", "end": 64, "out_dtype": "f32", "out_rank": 1}'
 - 'aten.arange.default {"dtype": "torch.int64", "end": 9, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.arange.default {"dtype": null, "end": 32, "out_dtype": "i64", "out_rank": 1}'
+- 'aten.arange.default {"dtype": null, "end": 4, "out_dtype": "i64", "out_rank": 1}'
+- 'aten.arange.default {"dtype": null, "end": 6, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.arange.start {"dtype": "torch.float32", "end": 12, "out_dtype": "f32", "out_rank": 1, "start":
   0.5}'
 - 'aten.arange.start {"dtype": "torch.float32", "end": 16, "out_dtype": "f32", "out_rank": 1, "start":
@@ -68,6 +73,8 @@ uncovered_op_configs:
 - 'aten.arange.start_step {"dtype": "torch.float32", "end": 16, "out_dtype": "f32", "out_rank": 1, "start":
   0.5, "step": 1}'
 - 'aten.arange.start_step {"dtype": "torch.float32", "end": 64, "out_dtype": "f32", "out_rank": 1, "start":
+  0, "step": 1}'
+- 'aten.arange.start_step {"dtype": "torch.int64", "end": 10240, "out_dtype": "i64", "out_rank": 1, "start":
   0, "step": 1}'
 - 'aten.arange.start_step {"dtype": "torch.int64", "end": 16, "out_dtype": "i64", "out_rank": 1, "start":
   0, "step": 1}'
@@ -85,6 +92,8 @@ uncovered_op_configs:
   0, "step": 2}'
 - 'aten.arange.start_step {"dtype": "torch.int64", "end": 9, "out_dtype": "i64", "out_rank": 1, "start":
   0, "step": 1}'
+- 'aten.arange.start_step {"dtype": null, "end": 14, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
+  1}'
 - 'aten.arange.start_step {"dtype": null, "end": 15, "out_dtype": "i64", "out_rank": 1, "start": 1, "step":
   1}'
 - 'aten.arange.start_step {"dtype": null, "end": 16, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
@@ -95,15 +104,21 @@ uncovered_op_configs:
   1}'
 - 'aten.arange.start_step {"dtype": null, "end": 25, "out_dtype": "i64", "out_rank": 1, "start": 1, "step":
   1}'
+- 'aten.arange.start_step {"dtype": null, "end": 28, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
+  1}'
 - 'aten.arange.start_step {"dtype": null, "end": 29, "out_dtype": "i64", "out_rank": 1, "start": 1, "step":
   1}'
 - 'aten.arange.start_step {"dtype": null, "end": 32, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
   1}'
 - 'aten.arange.start_step {"dtype": null, "end": 384, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
   1}'
+- 'aten.arange.start_step {"dtype": null, "end": 4, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
+  1}'
 - 'aten.arange.start_step {"dtype": null, "end": 48, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
   1}'
 - 'aten.arange.start_step {"dtype": null, "end": 49, "out_dtype": "i64", "out_rank": 1, "start": 1, "step":
+  1}'
+- 'aten.arange.start_step {"dtype": null, "end": 6, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
   1}'
 - 'aten.arange.start_step {"dtype": null, "end": 64, "out_dtype": "i64", "out_rank": 1, "start": 0, "step":
   1}'
@@ -129,15 +144,14 @@ uncovered_op_configs:
   [1, 4], "out_dtype": "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 4]}'
 - 'aten.batch_norm.default {"cudnn_enabled": false, "eps": 1e-05, "momentum": 0.1, "out_dtype": "f32",
   "out_rank": 3, "training": false}'
-- 'aten.batch_norm.default {"cudnn_enabled": false, "eps": 1e-06, "momentum": 0.1, "out_dtype": "f32",
-  "out_rank": 4, "training": false}'
 - 'aten.batch_norm.default {"cudnn_enabled": false, "eps": 1e-07, "momentum": 0.1, "out_dtype": "f32",
   "out_rank": 4, "training": false}'
 - 'aten.cat.default {"dim": -1, "out_dtype": "f32", "out_rank": 5}'
+- 'aten.cat.default {"dim": -1, "out_dtype": "i64", "out_rank": 2}'
 - 'aten.cat.default {"dim": 1, "out_dtype": "f32", "out_rank": 2}'
 - 'aten.chunk.default {"chunks": 2, "dim": -1, "out_dtype": "f32", "out_rank": 3}'
 - 'aten.chunk.default {"chunks": 3, "dim": 2, "out_dtype": "f32", "out_rank": 3}'
-- 'aten.chunk.default {"chunks": 3, "dim": 2, "out_dtype": "f32", "out_rank": 4}'
+- 'aten.clamp.Tensor {"out_dtype": "f32", "out_rank": 3}'
 - 'aten.clamp.default {"max": 13, "min": 0, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.clamp.default {"max": 13, "min": 0, "out_dtype": "i64", "out_rank": 2}'
 - 'aten.clamp.default {"max": 15, "min": null, "out_dtype": "i64", "out_rank": 1}'
@@ -149,14 +163,15 @@ uncovered_op_configs:
 - 'aten.clamp.default {"max": 407, "min": 0, "out_dtype": "i64", "out_rank": 2}'
 - 'aten.clamp.default {"max": 6, "min": null, "out_dtype": "f32", "out_rank": 3}'
 - 'aten.clamp.default {"max": null, "min": 0, "out_dtype": "f32", "out_rank": 3}'
+- 'aten.clamp.default {"max": null, "min": 0, "out_dtype": "i64", "out_rank": 3}'
 - 'aten.clamp.default {"max": null, "min": 0.0, "out_dtype": "f32", "out_rank": 1}'
+- 'aten.clone.default {"memory_format": "torch.contiguous_format", "out_dtype": "i64", "out_rank": 2}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 2, "pad": [0, 14], "value": 0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 2, "pad": [0, 23], "value": 0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 2, "pad": [0, 31], "value": 0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 2, "pad": [0, 7], "value": 0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 3, "pad": [1, 0, 1, 0], "value": 0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 4, "pad": [-1, 1, -1, 1], "value": 0.0}'
-- 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 0, 0], "value": 0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 0, 1, 0, 1], "value":
   0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 0, 10, 0, 10], "value":
@@ -177,9 +192,11 @@ uncovered_op_configs:
   0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 1, 0, 0, 0], "value":
   0.0}'
+- 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 4, "pad": [0, 2, 0, 2], "value": 0.0}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 4, "pad": [1, 1, 1, 1], "value": {"$nonfinite_float":
   "-inf"}}'
 - 'aten.constant_pad_nd.default {"out_dtype": "f32", "out_rank": 4, "pad": [3, 3, 3, 3], "value": 0.0}'
+- 'aten.contiguous.default {"memory_format": 0, "out_dtype": "f32", "out_rank": 3}'
 - 'aten.conv1d.default {"depthwise": false, "dilation": [1], "groups": 1, "kernel": [7], "out_dtype":
   "f32", "out_rank": 3, "padding": [3], "stride": [1]}'
 - 'aten.conv2d.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [12, 12], "out_dtype":
@@ -188,6 +205,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [7, 7]}'
 - 'aten.conv2d.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [16, 16], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [8, 8]}'
+- 'aten.conv2d.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [2, 2], "out_dtype":
+  "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [3, 3], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [3, 3]}'
 - 'aten.conv2d.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [32, 32], "out_dtype":
@@ -300,6 +319,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1024, "kernel": [3, 3], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [2, 2]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1024, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1024, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1024, "kernel": [7, 7], "out_dtype":
@@ -372,6 +393,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [5, 0], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1280, "kernel": [2, 2], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1280, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1280, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1296, "kernel": [5, 5], "out_dtype":
@@ -452,6 +475,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [5, 0], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 16, "kernel": [5, 5], "out_dtype":
   "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 16, "kernel": [7, 7], "out_dtype":
+  "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 160, "kernel": [1, 1], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 160, "kernel": [2, 2], "out_dtype":
@@ -460,6 +485,10 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 160, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [2, 2]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1600, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1600, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1640, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 166, "kernel": [3, 3], "out_dtype":
@@ -468,6 +497,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [1, 1], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 176, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 1792, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 180, "kernel": [3, 3], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 180, "kernel": [5, 5], "out_dtype":
@@ -534,8 +565,6 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 24, "kernel": [1, 1], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
-- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 24, "kernel": [5, 5], "out_dtype":
-  "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 24, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 240, "kernel": [1, 1], "out_dtype":
@@ -550,6 +579,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 256, "kernel": [9, 9], "out_dtype":
   "f32", "out_rank": 4, "padding": [4, 4], "stride": [1, 1]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 2560, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 264, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 268, "kernel": [5, 5], "out_dtype":
@@ -606,6 +637,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 320, "kernel": [3, 3], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [2, 2]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 320, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 320, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 320, "kernel": [7, 7], "out_dtype":
@@ -636,8 +669,6 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [4, 4], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 36, "kernel": [1, 1], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
-- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 360, "kernel": [5, 5], "out_dtype":
-  "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 3696, "kernel": [3, 3], "out_dtype":
   "f32", "out_rank": 4, "padding": [1, 1], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 376, "kernel": [7, 7], "out_dtype":
@@ -752,6 +783,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 544, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 560, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 560, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 57, "kernel": [5, 5], "out_dtype":
@@ -766,6 +799,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 584, "kernel": [9, 9], "out_dtype":
   "f32", "out_rank": 4, "padding": [4, 4], "stride": [1, 1]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 588, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 608, "kernel": [1, 1], "out_dtype":
   "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 608, "kernel": [3, 3], "out_dtype":
@@ -790,6 +825,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "padding": [2, 2], "stride": [2, 2]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 624, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
+- 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 630, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "padding": [2, 2], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 632, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "padding": [3, 3], "stride": [1, 1]}'
 - 'aten.conv2d.default {"depthwise": true, "dilation": [1, 1], "groups": 64, "kernel": [1, 11], "out_dtype":
@@ -970,6 +1007,8 @@ uncovered_op_configs:
 - 'aten.convolution.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [16, 16],
   "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [8, 8], "transposed":
   false}'
+- 'aten.convolution.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [2, 2], "out_dtype":
+  "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [3, 3], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [3, 3], "transposed": false}'
 - 'aten.convolution.default {"depthwise": false, "dilation": [1, 1], "groups": 1, "kernel": [3, 3], "out_dtype":
@@ -1100,6 +1139,9 @@ uncovered_op_configs:
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1024, "kernel": [3, 3],
   "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [2, 2], "transposed":
   false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1024, "kernel": [5, 5],
+  "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [2, 2], "transposed":
+  false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1024, "kernel": [7, 7],
   "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed":
   false}'
@@ -1196,6 +1238,9 @@ uncovered_op_configs:
   false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1280, "kernel": [2, 2],
   "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [1, 1], "transposed":
+  false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1280, "kernel": [5, 5],
+  "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [2, 2], "transposed":
   false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1280, "kernel": [7, 7],
   "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed":
@@ -1302,6 +1347,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [5, 0], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 16, "kernel": [5, 5], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [1, 1], "transposed": false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 16, "kernel": [7, 7], "out_dtype":
+  "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 160, "kernel": [1, 1], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 160, "kernel": [2, 2], "out_dtype":
@@ -1310,6 +1357,12 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [2, 2], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 160, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [2, 2], "transposed": false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1600, "kernel": [5, 5],
+  "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [1, 1], "transposed":
+  false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1600, "kernel": [5, 5],
+  "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [2, 2], "transposed":
+  false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1640, "kernel": [7, 7],
   "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed":
   false}'
@@ -1320,6 +1373,9 @@ uncovered_op_configs:
   false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 176, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 1792, "kernel": [5, 5],
+  "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [1, 1], "transposed":
+  false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 180, "kernel": [3, 3], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [2, 2], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 180, "kernel": [5, 5], "out_dtype":
@@ -1400,8 +1456,6 @@ uncovered_op_configs:
   false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 24, "kernel": [1, 1], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [1, 1], "transposed": false}'
-- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 24, "kernel": [5, 5], "out_dtype":
-  "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 24, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 240, "kernel": [1, 1], "out_dtype":
@@ -1418,6 +1472,9 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [2, 2], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 256, "kernel": [9, 9], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [4, 4], "stride": [1, 1], "transposed": false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 2560, "kernel": [5, 5],
+  "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [2, 2], "transposed":
+  false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 264, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 268, "kernel": [5, 5], "out_dtype":
@@ -1485,6 +1542,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 320, "kernel": [3, 3], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [2, 2], "transposed": false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 320, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 320, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 320, "kernel": [7, 7], "out_dtype":
@@ -1516,8 +1575,6 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [4, 4], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 36, "kernel": [1, 1], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [1, 1], "transposed": false}'
-- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 360, "kernel": [5, 5], "out_dtype":
-  "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 3696, "kernel": [3, 3],
   "out_dtype": "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [1, 1], "stride": [1, 1], "transposed":
   false}'
@@ -1642,6 +1699,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 544, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 560, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [2, 2], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 560, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 57, "kernel": [5, 5], "out_dtype":
@@ -1656,6 +1715,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 584, "kernel": [9, 9], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [4, 4], "stride": [1, 1], "transposed": false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 588, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 608, "kernel": [1, 1], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [0, 0], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 608, "kernel": [3, 3], "out_dtype":
@@ -1683,6 +1744,8 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [2, 2], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 624, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
+- 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 630, "kernel": [5, 5], "out_dtype":
+  "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [2, 2], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 632, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 64, "kernel": [1, 11], "out_dtype":
@@ -1844,6 +1907,9 @@ uncovered_op_configs:
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
 - 'aten.convolution.default {"depthwise": true, "dilation": [1, 1], "groups": 976, "kernel": [7, 7], "out_dtype":
   "f32", "out_rank": 4, "output_padding": [0, 0], "padding": [3, 3], "stride": [1, 1], "transposed": false}'
+- 'aten.cos.default {"out_dtype": "f32", "out_rank": 3}'
+- 'aten.div.Tensor_mode {"out_dtype": "i64", "out_rank": 2, "rounding_mode": "floor"}'
+- 'aten.div.Tensor_mode {"out_dtype": "i64", "out_rank": 3, "rounding_mode": "floor"}'
 - 'aten.dropout.default {"out_dtype": "f32", "out_rank": 2, "p": 0.125, "train": false}'
 - 'aten.dropout.default {"out_dtype": "f32", "out_rank": 3, "p": 0.125, "train": false}'
 - 'aten.dropout_.default {"out_dtype": "f32", "out_rank": 3, "p": 0.0, "train": false}'
@@ -1852,20 +1918,37 @@ uncovered_op_configs:
 - 'aten.einsum.default {"equation": "bhwc,wkc->bhwk", "out_dtype": "f32", "out_rank": 4, "path": null}'
 - 'aten.einsum.default {"equation": "nhw,ixh->nixw", "out_dtype": "f32", "out_rank": 4, "path": null}'
 - 'aten.einsum.default {"equation": "nixw,jyw->nijxy", "out_dtype": "f32", "out_rank": 5, "path": null}'
+- 'aten.eq.Scalar {"other": 0, "out_dtype": "bool", "out_rank": 2}'
+- 'aten.eq.Scalar {"other": 0, "out_dtype": "bool", "out_rank": 3}'
 - 'aten.eq.Scalar {"other": {"$nonfinite_float": "-inf"}, "out_dtype": "bool", "out_rank": 3}'
+- 'aten.eq.Tensor {"out_dtype": "bool", "out_rank": 3}'
+- 'aten.eq.Tensor {"out_dtype": "bool", "out_rank": 4}'
 - 'aten.exp.default {"out_dtype": "f32", "out_rank": 0}'
 - 'aten.exp.default {"out_dtype": "f32", "out_rank": 3}'
 - 'aten.exp.default {"out_dtype": "f32", "out_rank": 4}'
+- 'aten.expand.default {"implicit": false, "out_dtype": "i64", "out_rank": 2, "size": "[*2]"}'
+- 'aten.expand.default {"implicit": false, "out_dtype": "i64", "out_rank": 3, "size": "[*3]"}'
+- 'aten.flatten.using_ints {"end_dim": -1, "out_dtype": "f32", "out_rank": 3, "start_dim": -2}'
+- 'aten.flatten.using_ints {"end_dim": -1, "out_dtype": "i64", "out_rank": 1, "start_dim": 0}'
 - 'aten.flatten.using_ints {"end_dim": -2, "out_dtype": "f32", "out_rank": 3, "start_dim": 1}'
+- 'aten.flatten.using_ints {"end_dim": 1, "out_dtype": "f32", "out_rank": 2, "start_dim": 0}'
 - 'aten.flatten.using_ints {"end_dim": 2, "out_dtype": "f32", "out_rank": 3, "start_dim": 1}'
+- 'aten.flip.default {"dims": [-1], "out_dtype": "i64", "out_rank": 3}'
+- 'aten.floor_divide.default {"out_dtype": "i64", "out_rank": 2}'
+- 'aten.fmod.Scalar {"other": 14, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.fmod.Scalar {"other": 16, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.fmod.Scalar {"other": 24, "out_dtype": "i64", "out_rank": 1}'
+- 'aten.fmod.Scalar {"other": 28, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.fmod.Scalar {"other": 32, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.fmod.Scalar {"other": 48, "out_dtype": "i64", "out_rank": 1}'
+- 'aten.fmod.Scalar {"other": 56, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.fmod.Scalar {"other": 64, "out_dtype": "i64", "out_rank": 1}'
 - 'aten.fmod.Scalar {"other": 96, "out_dtype": "i64", "out_rank": 1}'
+- 'aten.full.default {"dtype": "torch.float32", "fill_value": 1, "out_dtype": "f32", "out_rank": 4, "size":
+  "[*4]"}'
 - 'aten.full_like.default {"dtype": null, "fill_value": 0, "memory_format": "torch.preserve_format", "out_dtype":
   "f32", "out_rank": 3}'
+- 'aten.ge.Scalar {"other": 0, "out_dtype": "bool", "out_rank": 3}'
 - 'aten.gelu.default {"approximate": "tanh", "out_dtype": "f32", "out_rank": 2}'
 - 'aten.gelu.default {"approximate": "tanh", "out_dtype": "f32", "out_rank": 3}'
 - 'aten.group_norm.default {"cudnn_enabled": false, "eps": 1e-05, "num_groups": 68, "out_dtype": "f32",
@@ -1877,13 +1960,23 @@ uncovered_op_configs:
   "padding": [0, 0], "stride": [16, 16]}'
 - 'aten.im2col.default {"dilation": [1, 1], "kernel_size": [4, 4], "out_dtype": "f32", "out_rank": 3,
   "padding": [0, 0], "stride": [4, 4]}'
+- 'aten.index_select.default {"dim": 1, "out_dtype": "f32", "out_rank": 4}'
+- 'aten.index_select.default {"dim": 2, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.layer_norm.default {"cudnn_enable": false, "eps": 1e-07, "normalized_shape": "[*1]", "out_dtype":
   "f32", "out_rank": 2}'
 - 'aten.leaky_relu.default {"negative_slope": 0.001, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.leaky_relu_.default {"negative_slope": 0.001, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.linalg_vector_norm.default {"dim": [2, 3], "dtype": null, "keepdim": true, "ord": 2, "out_dtype":
   "f32", "out_rank": 4}'
+- 'aten.logical_not.default {"out_dtype": "bool", "out_rank": 0}'
+- 'aten.logical_not.default {"out_dtype": "bool", "out_rank": 2}'
 - 'aten.logical_not.default {"out_dtype": "bool", "out_rank": 3}'
+- 'aten.lt.Scalar {"other": 10240, "out_dtype": "bool", "out_rank": 3}'
+- 'aten.max.dim {"dim": 1, "keepdim": false, "out_dtype": "i64", "out_rank": 2}'
+- 'aten.max_pool2d.default {"ceil_mode": true, "dilation": [1, 1], "kernel_size": [2, 2], "out_dtype":
+  "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
+- 'aten.max_pool2d_with_indices.default {"ceil_mode": true, "dilation": [1, 1], "kernel_size": [2, 2],
+  "out_dtype": "f32", "out_rank": 4, "padding": [0, 0], "stride": [1, 1]}'
 - 'aten.maximum.default {"out_dtype": "f32", "out_rank": 4}'
 - 'aten.mean.dim {"dim": [-1, -2], "dtype": null, "keepdim": false, "out_dtype": "f32", "out_rank": 2}'
 - 'aten.mean.dim {"dim": [-2, -1], "dtype": null, "keepdim": false, "out_dtype": "f32", "out_rank": 2}'
@@ -1891,6 +1984,7 @@ uncovered_op_configs:
 - 'aten.mean.dim {"dim": [1], "dtype": null, "keepdim": false, "out_dtype": "f32", "out_rank": 3}'
 - 'aten.mean.dim {"dim": [1], "dtype": null, "keepdim": true, "out_dtype": "f32", "out_rank": 3}'
 - 'aten.mean.dim {"dim": [3], "dtype": null, "keepdim": true, "out_dtype": "f32", "out_rank": 4}'
+- 'aten.meshgrid.indexing {"indexing": "ij", "out_dtype": "i64", "out_rank": 2}'
 - 'aten.mul.Scalar {"other": 0.18995892141289816, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.mul.Scalar {"other": 0.22590050090246122, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.mul.Scalar {"other": 0.2686424829558855, "out_dtype": "f32", "out_rank": 4}'
@@ -1917,6 +2011,8 @@ uncovered_op_configs:
 - 'aten.mul.Scalar {"other": 0.45180100180492244, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.mul.Scalar {"other": 0.4728708045015879, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.mul.Scalar {"other": 0.5, "out_dtype": "f32", "out_rank": 4}'
+- 'aten.mul.Scalar {"other": 1.0, "out_dtype": "f32", "out_rank": 4}'
+- 'aten.mul.Tensor {"out_dtype": "i64", "out_rank": 2}'
 - 'aten.mul_.Tensor {"out_dtype": "f32", "out_rank": 4}'
 - 'aten.native_group_norm.default {"C": "*", "HxW": "*", "N": "*", "eps": 1e-05, "group": 68, "out_dtype":
   "f32", "out_rank": 4}'
@@ -1924,6 +2020,9 @@ uncovered_op_configs:
   "f32", "out_rank": 4}'
 - 'aten.native_layer_norm.default {"eps": 1e-07, "normalized_shape": "[*1]", "out_dtype": "f32", "out_rank":
   2}'
+- 'aten.new_ones.default {"dtype": null, "out_dtype": "f32", "out_rank": 4, "size": "[*4]"}'
+- 'aten.one_hot.default {"num_classes": 10240, "out_dtype": "i64", "out_rank": 4}'
+- 'aten.ones.default {"dtype": "torch.bool", "out_dtype": "bool", "out_rank": 2, "size": "[*2]"}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 2, "pad": [0, 14], "value": null}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 2, "pad": [0, 23], "value": null}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 2, "pad": [0, 31], "value": null}'
@@ -1934,8 +2033,6 @@ uncovered_op_configs:
   0.0}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 0, 0], "value":
   0.0}'
-- 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 0, 0], "value":
-  null}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 0, 1, 0, 1],
   "value": null}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 0, 10, 0, 10],
@@ -1956,6 +2053,10 @@ uncovered_op_configs:
   "value": null}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [0, 0, 1, 0, 0, 0],
   "value": null}'
+- 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [0, 1, 0, 1], "value":
+  null}'
+- 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [0, 2, 0, 2], "value":
+  null}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [1, 1, 1, 1], "value":
   0.0}'
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [1, 1, 1, 1], "value":
@@ -1967,13 +2068,13 @@ uncovered_op_configs:
 - 'aten.pad.default {"mode": "constant", "out_dtype": "f32", "out_rank": 4, "pad": [3, 3, 3, 3], "value":
   null}'
 - 'aten.permute.default {"dims": [0, 1, 2, 3], "out_dtype": "f32", "out_rank": 4}'
+- 'aten.permute.default {"dims": [0, 1, 3, 4, 2, 5], "out_dtype": "f32", "out_rank": 6}'
+- 'aten.permute.default {"dims": [0, 2, 1, 3], "out_dtype": "i64", "out_rank": 4}'
 - 'aten.permute.default {"dims": [0, 2, 3, 4, 1], "out_dtype": "f32", "out_rank": 5}'
 - 'aten.permute.default {"dims": [0, 2, 4, 3, 5, 1], "out_dtype": "f32", "out_rank": 6}'
 - 'aten.permute.default {"dims": [0, 3, 1, 4, 2, 5], "out_dtype": "f32", "out_rank": 6}'
 - 'aten.permute.default {"dims": [0, 3, 4, 2, 1], "out_dtype": "f32", "out_rank": 5}'
-- 'aten.permute.default {"dims": [0, 3, 5, 1, 2, 4], "out_dtype": "f32", "out_rank": 6}'
 - 'aten.permute.default {"dims": [1, 0, 2, 3], "out_dtype": "f32", "out_rank": 4}'
-- 'aten.permute.default {"dims": [1, 0, 2, 4, 3], "out_dtype": "f32", "out_rank": 5}'
 - 'aten.permute.default {"dims": [1, 2, 0, 4, 3], "out_dtype": "f32", "out_rank": 5}'
 - 'aten.permute.default {"dims": [1, 4, 3, 0, 2], "out_dtype": "f32", "out_rank": 5}'
 - 'aten.permute.default {"dims": [2, 0, 1, 4, 3], "out_dtype": "f32", "out_rank": 5}'
@@ -1988,20 +2089,29 @@ uncovered_op_configs:
 - 'aten.pow.Scalar {"out_dtype": "f32", "out_rank": 1, "self": 10000}'
 - 'aten.relu.default {"out_dtype": "f32", "out_rank": 2}'
 - 'aten.relu.default {"out_dtype": "f32", "out_rank": 3}'
+- 'aten.remainder.Scalar {"other": 3, "out_dtype": "i64", "out_rank": 2}'
 - 'aten.repeat.default {"out_dtype": "f32", "out_rank": 3, "repeats": "[*3]"}'
 - 'aten.repeat_interleave.self_int {"dim": -1, "out_dtype": "f32", "out_rank": 4, "output_size": "*",
   "repeats": "*"}'
+- 'aten.repeat_interleave.self_int {"dim": 0, "out_dtype": "f32", "out_rank": 4, "output_size": "*", "repeats":
+  "*"}'
 - 'aten.repeat_interleave.self_int {"dim": 1, "out_dtype": "f32", "out_rank": 4, "output_size": "*", "repeats":
   "*"}'
 - 'aten.reshape_as.default {"out_dtype": "f32", "out_rank": 3}'
 - 'aten.rms_norm.default {"eps": 1e-05, "normalized_shape": "[*1]", "out_dtype": "f32", "out_rank": 3}'
 - 'aten.rms_norm.default {"eps": 1e-05, "normalized_shape": "[*1]", "out_dtype": "f32", "out_rank": 4}'
 - 'aten.rms_norm.default {"eps": 1e-06, "normalized_shape": "[*1]", "out_dtype": "f32", "out_rank": 4}'
+- 'aten.roll.default {"dims": [1, 2], "out_dtype": "f32", "out_rank": 4, "shifts": "[*2]"}'
 - 'aten.scaled_dot_product_attention.default {"dropout_p": 0.0, "enable_gqa": false, "is_causal": false,
   "out_dtype": "f32", "out_rank": 3, "scale": null}'
+- 'aten.scaled_dot_product_attention.default {"dropout_p": 0.0, "enable_gqa": false, "is_causal": false,
+  "out_dtype": "f32", "out_rank": 4, "scale": 1.0}'
 - 'aten.select.int {"dim": 0, "index": "*", "out_dtype": "f32", "out_rank": 2}'
 - 'aten.select.int {"dim": 0, "index": "*", "out_dtype": "i64", "out_rank": 2}'
+- 'aten.select.int {"dim": 2, "index": "*", "out_dtype": "i64", "out_rank": 2}'
+- 'aten.sin.default {"out_dtype": "f32", "out_rank": 3}'
 - 'aten.slice.Tensor {"dim": 0, "end": "*", "out_dtype": "f32", "out_rank": 4, "start": "*", "step": "*"}'
+- 'aten.slice.Tensor {"dim": 1, "end": "*", "out_dtype": "i64", "out_rank": 2, "start": "*", "step": "*"}'
 - 'aten.slice_scatter.default {"dim": 2, "end": "*", "out_dtype": "f32", "out_rank": 4, "start": "*",
   "step": "*"}'
 - 'aten.slice_scatter.default {"dim": 3, "end": "*", "out_dtype": "f32", "out_rank": 4, "start": "*",
@@ -2009,14 +2119,12 @@ uncovered_op_configs:
 - 'aten.softmax.int {"dim": 2, "dtype": null, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.split.Tensor {"dim": -1, "out_dtype": "f32", "out_rank": 3, "split_size": "*"}'
 - 'aten.split.Tensor {"dim": 2, "out_dtype": "f32", "out_rank": 3, "split_size": "*"}'
-- 'aten.split.Tensor {"dim": 2, "out_dtype": "f32", "out_rank": 4, "split_size": "*"}'
 - 'aten.split_with_sizes.default {"dim": -1, "out_dtype": "f32", "out_rank": 3, "split_sizes": "[*2]"}'
 - 'aten.split_with_sizes.default {"dim": -1, "out_dtype": "f32", "out_rank": 3, "split_sizes": "[*4]"}'
 - 'aten.split_with_sizes.default {"dim": 1, "out_dtype": "f32", "out_rank": 4, "split_sizes": "[*6]"}'
 - 'aten.split_with_sizes.default {"dim": 1, "out_dtype": "f32", "out_rank": 4, "split_sizes": "[*8]"}'
 - 'aten.split_with_sizes.default {"dim": 2, "out_dtype": "f32", "out_rank": 3, "split_sizes": "[*3]"}'
 - 'aten.split_with_sizes.default {"dim": 2, "out_dtype": "f32", "out_rank": 4, "split_sizes": "[*2]"}'
-- 'aten.split_with_sizes.default {"dim": 2, "out_dtype": "f32", "out_rank": 4, "split_sizes": "[*3]"}'
 - 'aten.split_with_sizes.default {"dim": 3, "out_dtype": "f32", "out_rank": 4, "split_sizes": "[*2]"}'
 - 'aten.sqrt.default {"out_dtype": "f32", "out_rank": 5}'
 - 'aten.square.default {"out_dtype": "f32", "out_rank": 2}'
@@ -2026,6 +2134,7 @@ uncovered_op_configs:
 - 'aten.squeeze.dims {"dim": [0], "out_dtype": "f32", "out_rank": 3}'
 - 'aten.squeeze.dims {"dim": [1], "out_dtype": "f32", "out_rank": 2}'
 - 'aten.stack.default {"dim": -1, "out_dtype": "f32", "out_rank": 5}'
+- 'aten.stack.default {"dim": -1, "out_dtype": "i64", "out_rank": 2}'
 - 'aten.stack.default {"dim": 0, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.stack.default {"dim": 1, "out_dtype": "f32", "out_rank": 3}'
 - 'aten.sub.Tensor {"alpha": 1, "out_dtype": "f32", "out_rank": 0}'
@@ -2033,13 +2142,13 @@ uncovered_op_configs:
   0}'
 - 'aten.sum.dim_IntList {"dim": [0], "dtype": null, "keepdim": false, "out_dtype": "f32", "out_rank":
   3}'
+- 'aten.sum.dim_IntList {"dim": [1], "dtype": null, "keepdim": false, "out_dtype": "f32", "out_rank":
+  3}'
 - 'aten.tanh.default {"out_dtype": "f32", "out_rank": 2}'
 - 'aten.to.dtype {"copy": false, "dtype": "torch.float32", "memory_format": null, "non_blocking": false,
   "out_dtype": "f32", "out_rank": 0}'
 - 'aten.to.dtype {"copy": false, "dtype": "torch.float32", "memory_format": null, "non_blocking": false,
   "out_dtype": "f32", "out_rank": 2}'
-- 'aten.to.dtype {"copy": false, "dtype": "torch.float32", "memory_format": null, "non_blocking": false,
-  "out_dtype": "f32", "out_rank": 3}'
 - 'aten.to.dtype {"copy": false, "dtype": "torch.float32", "memory_format": null, "non_blocking": false,
   "out_dtype": "f32", "out_rank": 5}'
 - 'aten.transpose.int {"dim0": 1, "dim1": 0, "out_dtype": "f32", "out_rank": 2}'
@@ -2051,8 +2160,12 @@ uncovered_op_configs:
 - 'aten.unfold.default {"dimension": 3, "out_dtype": "f32", "out_rank": 6, "size": 11, "step": 7}'
 - 'aten.unfold.default {"dimension": 3, "out_dtype": "f32", "out_rank": 6, "size": 14, "step": 8}'
 - 'aten.unsqueeze.default {"dim": -2, "out_dtype": "f32", "out_rank": 4}'
+- 'aten.unsqueeze.default {"dim": 0, "out_dtype": "f32", "out_rank": 5}'
+- 'aten.unsqueeze.default {"dim": 0, "out_dtype": "i64", "out_rank": 3}'
 - 'aten.unsqueeze.default {"dim": 1, "out_dtype": "f32", "out_rank": 2}'
 - 'aten.unsqueeze.default {"dim": 1, "out_dtype": "f32", "out_rank": 5}'
+- 'aten.unsqueeze.default {"dim": 1, "out_dtype": "i64", "out_rank": 2}'
+- 'aten.unsqueeze.default {"dim": 1, "out_dtype": "i64", "out_rank": 3}'
 - 'aten.unsqueeze.default {"dim": 2, "out_dtype": "f32", "out_rank": 4}'
 - 'aten.unsqueeze.default {"dim": 2, "out_dtype": "f32", "out_rank": 5}'
 - 'aten.unsqueeze.default {"dim": 3, "out_dtype": "f32", "out_rank": 5}'
@@ -2076,6 +2189,8 @@ uncovered_op_configs:
   4}'
 - 'aten.var.dim {"dim": [-1], "keepdim": true, "out_dtype": "f32", "out_rank": 4, "unbiased": true}'
 - 'aten.var.dim {"dim": [2, 3, 4], "keepdim": true, "out_dtype": "f32", "out_rank": 5, "unbiased": false}'
+- 'aten.view.default {"out_dtype": "i64", "out_rank": 1, "size": "[*1]"}'
+- 'aten.view.default {"out_dtype": "i64", "out_rank": 2, "size": "[*2]"}'
 - 'aten.view_as.default {"out_dtype": "f32", "out_rank": 4}'
 - 'aten.where.self {"out_dtype": "f32", "out_rank": 3}'
 include:
@@ -2144,6 +2259,15 @@ models:
     pretrained_tag: r512_in1k
     hf_hub_id: timm/csatv2.r512_in1k
     downloads: 33
+  cspnext_tiny:
+    family: cspnext
+    phase: ops
+    nodes: 130
+    weight_mb: 10.5
+    resolution: 224x224
+    release: true
+    pretrained_tag: rsb_a1_in1k
+    hf_hub_id: munehiro-k/cspnext_tiny.rsb_a1_in1k
   darknet17:
     family: cspnet
     phase: ops
@@ -2278,6 +2402,15 @@ models:
     pretrained_tag: r224_in1k
     hf_hub_id: timm/efficientvit_b0.r224_in1k
     downloads: 5253
+  emo_2m:
+    family: emo
+    phase: ops
+    nodes: 478
+    weight_mb: 9.1
+    resolution: 224x224
+    release: true
+    pretrained_tag: in1k
+    hf_hub_id: timm/emo_2m.in1k
   fastvit_t12:
     family: fastvit
     phase: ops
@@ -2362,16 +2495,6 @@ models:
     weight_mb: 47.2
     resolution: 224x224
     release: false
-  hgnetv2_b0:
-    family: hgnet
-    phase: ops
-    nodes: 192
-    weight_mb: 22.9
-    resolution: 224x224
-    release: true
-    pretrained_tag: ssld_stage2_ft_in1k
-    hf_hub_id: timm/hgnetv2_b0.ssld_stage2_ft_in1k
-    downloads: 2302
   hiera_tiny_224:
     family: hiera
     phase: ops
@@ -2870,13 +2993,6 @@ models:
     pretrained_tag: ra_in1k
     hf_hub_id: timm/skresnet18.ra_in1k
     downloads: 1415
-  starnet_s050:
-    family: starnet
-    phase: ops
-    nodes: 75
-    weight_mb: 2.1
-    resolution: 224x224
-    release: false
   starnet_s100:
     family: starnet
     phase: ops
@@ -2894,16 +3010,13 @@ models:
     pretrained_tag: dist_in1k
     hf_hub_id: timm/swiftformer_xs.dist_in1k
     downloads: 907
-  swin_tiny_patch4_window7_224:
-    family: swin_transformer
+  test_coatnet:
+    family: maxxvit
     phase: ops
-    nodes: 584
-    weight_mb: 107.9
-    resolution: 224x224
+    nodes: 145
+    weight_mb: 2.2
+    resolution: 160x160
     release: false
-    pretrained_tag: ms_in1k
-    hf_hub_id: timm/swin_tiny_patch4_window7_224.ms_in1k
-    downloads: 168386
   test_convnext2:
     family: convnext
     phase: ops
@@ -2927,7 +3040,7 @@ models:
   test_vit4:
     family: vision_transformer
     phase: ops
-    nodes: 192
+    nodes: 202
     weight_mb: 3.9
     resolution: 160x160
     release: false
@@ -2994,7 +3107,7 @@ models:
   vit_small_patch16_lingbot:
     family: eva
     phase: ops
-    nodes: 550
+    nodes: 574
     weight_mb: 82.4
     resolution: 512x512
     release: false
@@ -3013,7 +3126,7 @@ models:
   volo_d1_224:
     family: volo
     phase: ops
-    nodes: 458
+    nodes: 459
     weight_mb: 101.6
     resolution: 224x224
     release: false

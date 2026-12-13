@@ -1,6 +1,6 @@
 {
   "dialect": "functional_aten",
-  "model_json_sha256": "7808b457989205d289386cd3c72d76c9ea63d2bcb582f131bb9c0bf055351a6e",
+  "model_json_sha256": "626a77753285c6701e3f44de4ca094ddbb7a6aa3dcfcde3be13576bc4cd22ed6",
   "ops": [
     [
       "aten._native_batch_norm_legit_no_training.default",
@@ -88,6 +88,15 @@
         "out_rank": 5
       },
       4
+    ],
+    [
+      "aten.clone.default",
+      {
+        "memory_format": null,
+        "out_dtype": "bf16",
+        "out_rank": 2
+      },
+      1
     ],
     [
       "aten.clone.default",

@@ -1,6 +1,6 @@
 {
   "dialect": "functional_aten",
-  "model_json_sha256": "133169480d16efcd6efb7b39460756e26f5b98320c1638d6dc904ffdfb292327",
+  "model_json_sha256": "4107c91eef2ae3c4ceef6269094d596850acafb5cf1c939ba1a2898a7c00c211",
   "ops": [
     [
       "aten._native_batch_norm_legit_no_training.default",
@@ -338,6 +338,24 @@
         "value": null
       },
       2
+    ],
+    [
+      "aten.pad.default",
+      {
+        "mode": "constant",
+        "out_dtype": "f16",
+        "out_rank": 4,
+        "pad": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "value": {
+          "$nonfinite_float": "-inf"
+        }
+      },
+      1
     ],
     [
       "aten.relu.default",
